@@ -1,4 +1,4 @@
-# Getting the code (from Github)
+# Getting the code
 Before starting, make sure you have "Git" installed and have access to the [discobots2587 Github page](https://github.com/discobots2587). Go to the [Home](Home) wikipage for details on doing this setup.
 
 ## Create a project folder (if necessary)
