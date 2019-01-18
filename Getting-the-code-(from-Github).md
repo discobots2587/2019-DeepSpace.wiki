@@ -1,0 +1,51 @@
+# Getting the code (from Github)
+Before starting, make sure you have "Git" installed and have access to the [discobots2587 Github page](https://github.com/discobots2587). Go to the [Home](Home) wikipage for details on doing this setup.
+
+## Create a project folder (if necessary)
+You'll need an easily accessible area where you can organize all of your current and future discobots code. Based on your preference, make a "discobots2587" folder on your "Desktop" or in your "Documents" folder. Instructions below will assume you use the "Git Bash" terminal.
+1. Change directory (cd) to your "Desktop" or "Documents" folder.
+
+   `cd ~/Desktop` or `cd ~/Documents`
+2. Make a new directory (mkdir) called "discobots2587".
+
+   `mkdir discobots2587`
+3. Change directory (cd) to your "discobots2587" folder.
+
+   `cd discobots2587`
+4. Confirm you are in your "discobots2587" folder and are ready to move on
+
+   `pwd` - should show the full path and should end with "discobots2587"
+   ```
+   pvu@peters-mbp:~/Desktop/discobots2587$ pwd
+   /Users/pvu/Desktop/discobots2587
+   ```
+
+## Clone the "2019-DeepSpace" Git repository
+The code is hosted on GitHub at this link: https://github.com/discobots2587/2019-DeepSpace.
+1. Open the Github link in your browser.
+2. Click the green "Clone or download" button and copy the link (should be https://github.com/discobots2587/2019-DeepSpace.git)
+3. In your existing "Git Bash" terminal, clone the repo in your "discobots2587" directory.
+
+   `git clone https://github.com/discobots2587/2019-DeepSpace.git`
+
+   ```
+   pvu@peters-mbp:~/Desktop/discobots2587$ git clone https://github.com/discobots2587/2019-DeepSpace.git
+   Cloning into '2019-DeepSpace'...
+   remote: Enumerating objects: 167, done.
+   remote: Counting objects: 100% (167/167), done.
+   remote: Compressing objects: 100% (69/69), done.
+   remote: Total 167 (delta 52), reused 165 (delta 50), pack-reused 0
+   Receiving objects: 100% (167/167), 81.56 KiB | 1.73 MiB/s, done.
+   Resolving deltas: 100% (52/52), done.
+   ```
+4. Confirm the code was cloned properly
+   ```
+   pvu@peters-mbp:~/Desktop/discobots2587$ ls
+   2018-PowerUp  2019-DeepSpace  2019FRCGameSeasonManual.pdf
+   pvu@peters-mbp:~/Desktop/discobots2587$ cd 2019-DeepSpace/
+   pvu@peters-mbp:~/Desktop/discobots2587/2019-DeepSpace(master)$ git status
+   On branch master
+   Your branch is up to date with 'origin/master'.
+
+   nothing to commit, working tree clean
+   ```
