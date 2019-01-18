@@ -1,20 +1,26 @@
 # Getting the code
 Before starting, make sure you have "Git" installed and have access to the [discobots2587 Github page](https://github.com/discobots2587). Go to the [Home](Home) wikipage for details on doing this setup.
 
+The convention for showing command line interface (CLI) usage is to prepend the CLI command with `$ ` to signify that you are running it in a linux shell such as BASH. We will use "Git Bash" as our linux shell for Windows machines. MacOs already has "Terminal" which you can use. For example:
+
+`$ ls` - Run the "ls" command in the terminal, which lists all of the contents of the current directory 
+
 ## Create a project folder (if necessary)
-You'll need an easily accessible area where you can organize all of your current and future discobots code. Based on your preference, make a "discobots2587" folder on your "Desktop" or in your "Documents" folder. Instructions below will assume you use the "Git Bash" terminal.
+You'll need an easily accessible area where you can organize all of your current and future discobots code. Based on your preference, make a "discobots2587" folder on your "Desktop" or in your "Documents" folder. Instructions below will assume you use the "Git Bash" terminal for Windows or "Terminal" for MacOS.
 1. Change directory (cd) to your "Desktop" or "Documents" folder.
 
-   `cd ~/Desktop` or `cd ~/Documents`
+   `$ cd ~/Desktop` or `$ cd ~/Documents`
+
+   NOTE: The path may look a bit different on Windows where you might need to through a "users" directory and your user profile's directory.
 2. Make a new directory (mkdir) called "discobots2587".
 
-   `mkdir discobots2587`
+   `$ mkdir discobots2587`
 3. Change directory (cd) to your "discobots2587" folder.
 
-   `cd discobots2587`
+   `$ cd discobots2587`
 4. Confirm you are in your "discobots2587" folder and are ready to move on
 
-   `pwd` - should show the full path and should end with "discobots2587"
+   `$ pwd` - should show the full path and should end with "discobots2587"
    ```
    pvu@peters-mbp:~/Desktop/discobots2587$ pwd
    /Users/pvu/Desktop/discobots2587
@@ -26,7 +32,7 @@ The code is hosted on GitHub at this link: https://github.com/discobots2587/2019
 2. Click the green "Clone or download" button and copy the link (should be https://github.com/discobots2587/2019-DeepSpace.git)
 3. In your existing "Git Bash" terminal, clone the repo in your "discobots2587" directory.
 
-   `git clone https://github.com/discobots2587/2019-DeepSpace.git`
+   `$ git clone https://github.com/discobots2587/2019-DeepSpace.git`
 
    ```
    pvu@peters-mbp:~/Desktop/discobots2587$ git clone https://github.com/discobots2587/2019-DeepSpace.git
@@ -52,20 +58,20 @@ The code is hosted on GitHub at this link: https://github.com/discobots2587/2019
 ## Extra setup to increase coding productivity
 1. Setup your default editor to use "nano" (`^` key means "Ctrl" for Windows or "Control" for MacOS)
 
-   `git config --global core.editor "nano"`
+   `$ git config --global core.editor "nano"`
 
    If you prefer "notepad++" (you must install), "emacs", or "VIM", you can use those instead.
 
-   `git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe' -multiInst -nosession"`
+   `$ git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe' -multiInst -nosession"`
 
-   `git config --global core.editor "emacs"`
+   `$ git config --global core.editor "emacs"`
 
-   `git config --global core.editor "vim"`
+   `$ git config --global core.editor "vim"`
 2. Setup your contact info
 
    ```
-   git config --global user.name "John Doe"
-   git config --global user.email johndoe@example.com
+   $ git config --global user.name "John Doe"
+   $ git config --global user.email johndoe@example.com
    ```
 3. Create a `.bash_profile` file in your home directory (`~`) with the following contents
    ```
@@ -90,3 +96,11 @@ The code is hosted on GitHub at this link: https://github.com/discobots2587/2019
    fi
    ```
 
+   NOTE: Going forward, you can use $<environment_variable_name> with any linux command for convenience.
+   ```
+   pvu@peters-mbp:~$ ls $DEEPSPACE_CODE
+   Main.java  OI.java  Robot.java  RobotMap.java  commands  lib  subsystems  util
+   pvu@peters-mbp:~$ cd $DEEPSPACE_CODE
+   pvu@peters-mbp:~/Desktop/discobots2587/2019-DeepSpace/src/main/java/frc/robot(master)$ ls
+   Main.java  OI.java  Robot.java  RobotMap.java  commands  lib  subsystems  util
+   ```
