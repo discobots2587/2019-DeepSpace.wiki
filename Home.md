@@ -3,13 +3,13 @@ Listed below will include all of the resources to help every coder on contributi
 1. Environment/Computer Setup
    * [VSCode Installation](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/1027503-installing-c-and-java-development-tools-for-frc)
    * [Git (source control management)](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
-   * Getting our code (from Github) - TODO
-   * Misc setup for better coding efficiency - TODO
+   * [[Getting the code|Getting the code]]
+   * [[Misc setup|Misc setup]]
 2. **REQUIRED MUST-READ** Resources
-   * Priority Task List - TODO
-   * Coding Workflow - TODO
-   * 10 Commandments of Coding (at least for 2019-DeepSpace) - TODO
-   * Java (minimal) Coding-style Guidelines (mostly from Google) - TODO
+   * [[Priority Task List|Priority Task List]]
+   * [[Coding Workflow|Coding Workflow]]
+   * [[10 Commandments of Coding|10 Commandments of Coding]]
+   * [[Java Coding-style Guidelines|Java Coding-style Guidelines]]
 3. FRC Robot-Coding Resources
    * [Building and deploying code to a RoboRio](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/1027063-building-and-deploying-to-a-roborio)
    * [Viewing console output](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/599746-viewing-console-output)
