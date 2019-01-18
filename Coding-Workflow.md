@@ -1,7 +1,7 @@
 # Coding Workflow
-Since we are working as a 2+ person team, we'll need to stick to a general workflow to allow us to contribute to the same codebase with minimal issues/problems. There's a lot of possible workflow to pick from which are discuss pretty well in this article: https://www.atlassian.com/git/tutorials/comparing-workflows.
+Since we are working as a 2+ person team, we'll need to stick to a general workflow to allow us to contribute to the same codebase with minimal issues/problems. There are several possible workflows to pick from, some of which are discussed in this article: https://www.atlassian.com/git/tutorials/comparing-workflows.
 
-After assessing various workflows, I suggest using the "OneFlow" Branching Model and using Github's native "Pull Request" feature for code reviews for complex code/people working remotely.
+After assessing various workflows, we will use the "OneFlow" branching model. Also, we will use Github's native "Pull Request" feature for code reviews for complex code/people working remotely.
 
 ## Using the "OneFlow" Branching Model
 The OneFlow branching model has many advantages to offer and are summarized below ([here are more details](https://www.endoflineblog.com/oneflow-a-git-branching-model-and-workflow)).
