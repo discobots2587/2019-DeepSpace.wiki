@@ -35,4 +35,34 @@ $ git branch -d feature/my-feature                 # 6. Delete your feature bran
 ### Feature branch lifespan
 To minimize merge conflicts, all feature branches will be very small in scope and thus, should last no more than 3 days. If it takes more than 3 days to try to code and test a task fully, then the scope needs to be smaller to merge it quicker - even if it's not fully working (if possible).
 ## Github's native "Pull Request" feature
-TBD (Will be ready by Jan 20 @ 9am CST)
+Pull requests are used to allow you and others to:
+* review side-by-side code changes between remote branches (typically the "master" branch is the base branch),
+* review side-by-side code changes between individual commits on a remote branch,
+* write in-line review comments,
+* write overall commit review comments,
+* approve/reject the pull request itself, and
+* merge the pull request to master branch (or w/e your base branch is).
+
+GitHub has built-in features to create, review, and close pull requests from the GUI. Below is a general summary of steps to start and complete a pull request - to merge it into the master branch.
+
+1. Create a local feature branch with your code changes (if you haven't made one already)
+
+   If you worked off the master branch until now, run the following to create the local branch from the master branch:
+
+   `$ git checkout -b feature/feature_branch`
+
+2. Create a remote feature branch with your code changes (based off of your local feature branch)
+
+   From your local branch, run the following to create the remote branch:
+
+   `$ git push origin feature/feature_branch`
+
+3. In GitHub, create a "New Pull Request"
+   1. Specify your remote branch as the compare branch (the "master" will remain as the base branch)
+   2. Update the title of the pull request to be similar to a git commit title (e.g, "Added feature")
+   3. Update the body of the pull request to be similar to a git commit body (make sure to point out things you want people to know when reviewing)
+   4. Add other misc info (your mentors and team-members as reviewers, yourself as the owner)
+   5. Submit "Pull Request"
+4. To add more code changes to pull request, make commits to your local branch like normal and push these commits to your remote branch (the compare branch in Step 2)
+5. After at least 1 reviewer marks the pull request as "Approved", merge the pull request to the remote master branch by pressing the "Rebase and merge".
+
