@@ -1,10 +1,10 @@
 1. catapult 
- - launchHigh
- - launchLow
+   * launchHigh
+   * launchLow
 2. intake - yunchao
- - grab
- - feed
-   -both directions
+   * grab
+   * feed
+   * both directions
 3. arm
- - dump
- - raise 
+  * dump
+  *raise 
