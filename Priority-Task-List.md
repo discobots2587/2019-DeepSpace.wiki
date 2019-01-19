@@ -7,25 +7,33 @@ Listed below are all of the tasks we will have planned this season. Every task w
    * Control functions of robot (actuators)
    * Stream a camera feed to the Dashboard (overhead/hopefully also able to see intake a bit)
 2. Improve driving/operating ability (30%-effectiveness)
+   * Stream a 2nd camera feed to the Dashboard (overhead/hopefully also able to see intake a bit)
+      * Switching
+      * Simultaneous
    * Use sensors for detecting system state
+      * encoders on drive train
+      * limit switches/IR sensors for game object possession
+      * hall-effect sensor for lift
+      * something to know whether things are extended or not (hatch beak, cargo intake)
    * Display simple, periodic diagnostic/state information to Dashboard
    * Allow driver/operator to control things as low, medium, high speeds
    * Handle driver/operator OI jitters
      * Deadband around joystick-axis
+     * Simple ramping around joystick-axis
      * Consider button release instead of button press for triggering
    * Increase reliability of functions on OI button choices (e.g., sometimes require both L&R triggers, placement of buttons on stronger/more comfortable fingers)
-3. Prevent brownouts/HW failures
-4. Improve driving/operating ability (60%-effectiveness)
+3. Improve driving/operating ability (60%-effectiveness)
    * Allow driver/operator to control things as fine as practically possible
      * Ramping (Bezier curve?)
-   * Use PI closed-loop control to anything that requires any error-adjustment
-   * Use simple vision-processing (e.g., whether target is in front or not)
-   * Enable driver to never take eyes off robot (okay for operator)
    * Automate! (when practical)
       * Automate using sensors for detecting system state
       * Automate a series (also maybe some in parallel) of commands
+   * Use PI closed-loop control to anything that requires any error-adjustment
+   * Use simple vision-processing (e.g., whether target is in front or not)
+   * Enable driver to never take eyes off robot (okay for operator)
+4. Prevent brownouts/HW failures
 5. Improve driving/operating ability (90%-effectiveness)
    * Display complex, periodic diagnostic/state information to Dashboard
    * Use PID closed-loop control to anything that requires any error-adjustment
    * Use complex vision-processing (e.g., distance, angles, blob-detection)
-   * Stream a 2nd camera feed (intakes?)
+   * Stream a 3rd camera feed
