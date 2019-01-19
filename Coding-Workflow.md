@@ -1,4 +1,6 @@
 # Coding Workflow
+EDIT: Since we currently are working closely with the 2 programmers on the team, we'll use the centralized workflow where we work directly off master.
+
 Since we are working as a 2+ person team, we'll need to stick to a general workflow to allow us to contribute to the same codebase with minimal issues/problems. There are several possible workflows to pick from, some of which are discussed in this article: https://www.atlassian.com/git/tutorials/comparing-workflows.
 
 After assessing various workflows, we will use the "OneFlow" branching model. Also, we will use Github's native "Pull Request" feature for code reviews for complex code/people working remotely.
