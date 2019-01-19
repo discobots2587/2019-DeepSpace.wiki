@@ -37,3 +37,10 @@ Listed below are all of the tasks we will have planned this season. Every task w
    * Use PID closed-loop control to anything that requires any error-adjustment
    * Use complex vision-processing (e.g., distance, angles, blob-detection)
    * Stream a 3rd camera feed
+
+## Task List
+* deadband - yunchao
+* basic-square function for adjusting speed - yunchao
+* test-making subsystems/commands - operating functions
+  * test logic using sensors
+* driver station-processed video stream
