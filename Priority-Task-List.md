@@ -44,3 +44,4 @@ Listed below are all of the tasks we will have planned this season. Every task w
 * test-making subsystems/commands - operating functions - yunchao - IN PROGRESS on "Flipside" branch
   * test logic using sensors
 * driver station-processed video stream
+* advanced ramped - rahul - IN PROGRESS
