@@ -3,20 +3,20 @@ Listed below are all of the tasks we will have planned this season. Every task w
 
 ## Programming Priorities
 1. Core functions
-   * Drive robot
-   * Control functions of robot (actuators)
-   * Stream a camera feed to the Dashboard (overhead/hopefully also able to see intake a bit)
+   * Drive robot - DONE (Tank drive and arcade drive)
+   * Control functions of robot (actuators) - TODO
+   * Stream a camera feed to the Dashboard (overhead/hopefully also able to see intake a bit) - IN PROGRESS - demoed but not merged to master
 2. Improve driving/operating ability (30%-effectiveness)
    * Stream a 2nd camera feed to the Dashboard (overhead/hopefully also able to see intake a bit)
       * Switching
-      * Simultaneous
+      * Simultaneous - IN PROGRESS - demoed but not merged to master
    * Use sensors for detecting system state
       * encoders on drive train
       * limit switches/IR sensors for game object possession
       * hall-effect sensor for lift
       * something to know whether things are extended or not (hatch beak, cargo intake)
    * Display simple, periodic diagnostic/state information to Dashboard
-   * Allow driver/operator to control things as low, medium, high speeds
+   * Allow driver/operator to control things as low, medium, high speeds?
    * Handle driver/operator OI jitters
      * Deadband around joystick-axis
      * Simple ramping around joystick-axis
@@ -39,8 +39,8 @@ Listed below are all of the tasks we will have planned this season. Every task w
    * Stream a 3rd camera feed
 
 ## Task List
-* deadband - yunchao
-* basic-square function for adjusting speed - yunchao
-* test-making subsystems/commands - operating functions
+* deadband - yunchao - DONE
+* basic-square function for adjusting speed - yunchao - DONE
+* test-making subsystems/commands - operating functions - yunchao - IN PROGRESS on "Flipside" branch
   * test logic using sensors
 * driver station-processed video stream
