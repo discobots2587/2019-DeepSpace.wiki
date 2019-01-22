@@ -41,7 +41,11 @@ Listed below are all of the tasks we will have planned this season. Every task w
 ## Task List
 * deadband - yunchao - DONE
 * basic-square function for adjusting speed - yunchao - DONE
-* test-making subsystems/commands - operating functions - yunchao - IN PROGRESS on "Flipside" branch
+* test-making subsystems/commands - operating functions- IN PROGRESS on "Flipside" branch
+  * intake subsystem - yunchao
+  * arm subsystem - alaric & Ryker
+  * catapult subsystem - dane
   * test logic using sensors
 * driver station-processed video stream
 * advanced ramped - rahul - IN PROGRESS
+* 
