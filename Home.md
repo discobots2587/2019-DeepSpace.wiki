@@ -6,9 +6,16 @@ Listed below will include all of the resources to help every coder on contributi
    * [[Getting the code|Getting the code]]
 2. **REQUIRED MUST-READ** Resources
    * [[Priority Task List|Priority Task List]]
+   * [[Command-based Programming 101|Command-based Programming 101]]
    * [[Coding Workflow|Coding Workflow]]
    * [[10 Commandments of Coding|10 Commandments of Coding]]
    * [[Java Coding-style Guidelines|Java Coding-style Guidelines]]
+3. Subsystem Design Details
+   * [[DriveTrain Subsystem|DriveTrain Subsystem]]
+   * [[Elevator Subsystem|Elevator Subsystem]]
+   * [[Hatch Subsystem|Hatch Subsystem]]
+   * [[CargoIntake Subsystem|CargoIntake Subsystem]]
+   * [[CargoLauncher Subsystem|CargoLauncher Subsystem]] (NOTE: Name TBD since this isn't accurate)
 3. FRC Robot-Coding Resources
    * [Building and deploying code to a RoboRio](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/1027063-building-and-deploying-to-a-roborio)
    * [Viewing console output](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/599746-viewing-console-output)
