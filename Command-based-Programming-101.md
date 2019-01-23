@@ -17,8 +17,8 @@ The file (and subdirectory) structure organizes the code into logical areas to h
         Intake.java
         ...
     util/
-        ...
         Constants.java
+        ...
     Main.java
     OI.java
     Robot.java
@@ -29,25 +29,25 @@ These files are the foundation of how the code runs.
 1. `Main.java` - Starts the robot code
 2. `OI.java` - Contains any code relating to the Operator Interface
    * driverOI and operatorOI initialization
-   * buttons and axis mapping
+   * button-to-port and axis-to-port mapping
    * button-to-command mapping
-3. `Robot.java` - Contains the code relating to the robot SW lifecycle
+3. `Robot.java` - Contains the code relating to the robot software lifecycle
    * subsystem initialization
    * misc initialization (e.g., camera(s), dashboard, other processors like pigeon-board.)
    * general periodic function (e.g., dashboard and other processor updates)
    * auton (init and periodic functions)
    * teleop (init and periodic functions)
-       * generally will run commands from the scheduler
+       * generally will run commands from the scheduler (explained further in "Scheduling Commands" subsection)
    * test (init and periodic functions)
-   NOTE: We may further abstract out the code into two more top-level files, `Teleop.java` and `Auton.java`.
+   NOTE: We may further abstract out the code into two more top-level files, `Teleop.java` and `Auton.java` in future seasons.
 4. `RobotMap.java` - Contains the port numbering for various components (PWM, CAN, PCM12v, PCM24v, DIO, Analog)
 
 ### Summary of subdirectories
 1. `subsystem/` - Each subsystem maps to a major physical subsystem on the robot
    * component(s) initialization with proper `RobotMap.java` port numbering - should be "Private" in scope
    * initialDefaultCommand() setup (if necessary - mainly only `DriveTrain.java` expected to use this)
-   * low-level functions which operate on component(s) and exposes this functionality to `commands/` - should be "Public" in scope
-2. `commands/` - Each command is a single function which operates on a single subsystem (typically named <SubSystem><Action> like `IntakeSet.java`)
+   * low-level function(s) which operate on component(s) and exposes functionality to higher-level `commands/` - should be "Public" in scope
+2. `commands/` - Each command is a single functionality which operates on a single subsystem (typically named <SubSystem><Action> like `IntakeSet.java` - as long as each command is easily identifiable to a subsystem)
    * `initialize()` - Setup the command (if any) and it runs only once per command object instantiation
    * `execute()` - Called on every command call (typically on OI-mapped button `.pressed()` or `.released()`)
    * `isFinished()` - Called after every `execute()` and a return of `False` will return the command back into the queue
@@ -55,10 +55,14 @@ These files are the foundation of how the code runs.
    * `interrupted()` - Called when another command which requires 1+ of the same subsystem is scheduled to run (if any)
 3. `util/` - All utilities used by all other code are located here
    * Constants.java - All "magic numbers" will be stored here (to minimize hardcoded values directly in code for better readability)
-4. `lib/` - All libraries used by all other code are located here (e.g., all our OI port-mapping to buttons for different controllers)
+   * TODO: Add logging utilities here
+4. `lib/` - All libraries used by certain related pieces of code are located here (e.g., all our OI port-mapping to buttons for different controllers - which are used only by the DriveTrain subsystem)
+   * TODO: Add Dashboard utilities here
 
-## How are things run?
+## How are things run? (Scheduling Commands)
 To put simplistically, most of the code is run as a First-In-First-Out (FIFO) queue where only commands are added to the queue. When the robot starts (via `Main.java`), it runs various initialization and periodic functions (via `Robot.java`) based on the "phase" given by FMS. Periodic functions are called every ~20ms and typically, the scheduler is run in these periodic functions via `Scheduler.getInstance().run();`. When buttons (mapped to commands in `OI.java`) are triggered, it'll add those commands to the scheduler's command queue to be executed next.
+
+The first commands that are scheduled are any commands specified in the `initializeDefaultCommand()` for each subsystem. Typically, we expect only the `DriveTrain` subsystem to specify this since we want to immediately start driving. We also specifically set the `DriveTrain`'s default command to always return `False` in its `isFinished()` function so that we can continue to drive, especially when no other commands are queued.
 
 It's important that the scheduler's command queue become empty on each phases's initialization function.
 ## What else should I know?
