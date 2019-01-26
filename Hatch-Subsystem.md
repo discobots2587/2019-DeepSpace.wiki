@@ -1,9 +1,9 @@
 # Hatch Subsystem
 The "Hatch" subsystem will contain all components and functionality for controlling and scoring the Hatch panels. This is placed on the "back" of the robot.
 
-CAD images:
-* ![Hatch CAD (overview)](https://discobots.slack.com/files/U3KRYL5B8/FFHEVDSAU/image.png)
-* ![Hatch CAD (front)](https://discobots.slack.com/files/U3KRYL5B8/FFKKD67UN/image.png)
+CAD images (must have access to Discobots Slack channel):
+* [Hatch CAD (overview)](https://discobots.slack.com/files/U3KRYL5B8/FFHEVDSAU/image.png)
+* [Hatch CAD (front)](https://discobots.slack.com/files/U3KRYL5B8/FFKKD67UN/image.png)
 
 ## Design and Requirements
 There are 2 separate pneumatic actuators for the "Hatch" subsystem:
