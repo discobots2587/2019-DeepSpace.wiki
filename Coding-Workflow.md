@@ -66,5 +66,5 @@ GitHub has built-in features to create, review, and close pull requests from the
    4. Add other misc info (your mentors and team-members as reviewers, yourself as the owner)
    5. Submit "Pull Request"
 4. To add more code changes to pull request, make commits to your local branch like normal and push these commits to your remote branch (the compare branch in Step 2)
-5. After at least 1 reviewer marks the pull request as "Approved", merge the pull request to the remote master branch by pressing the "Rebase and merge".
+5. After at least 1 reviewer marks the pull request as "Approved", merge the pull request to the remote master branch by pressing the "Merge pull request" button.
 
