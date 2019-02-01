@@ -56,24 +56,7 @@ The code is hosted on GitHub at this link: https://github.com/discobots2587/2019
    nothing to commit, working tree clean
    ```
 ## Extra setup to increase coding productivity
-1. Setup your default editor to use "nano" (`^` key means "Ctrl" for Windows or "Control" for MacOS)
-
-   `$ git config --global core.editor "nano"`
-
-   If you prefer "notepad++" (you must install), "emacs", or "VIM", you can use those instead.
-
-   `$ git config --global core.editor "'C:/Program Files (x86)/Notepad++/notepad++.exe' -multiInst -nosession"`
-
-   `$ git config --global core.editor "emacs"`
-
-   `$ git config --global core.editor "vim"`
-2. Setup your contact info
-
-   ```
-   $ git config --global user.name "John Doe"
-   $ git config --global user.email johndoe@example.com
-   ```
-3. Create a `.bash_profile` file in your home directory (`~`) with the following contents
+1. Create a `.bash_profile` file in your home directory (`~`) with the following contents
    ```
    if [ -n "$BASH_VERSION" ]; then
       # include .bashrc if it exists
@@ -103,4 +86,11 @@ The code is hosted on GitHub at this link: https://github.com/discobots2587/2019
    pvu@peters-mbp:~$ cd $DEEPSPACE_CODE
    pvu@peters-mbp:~/Desktop/discobots2587/2019-DeepSpace/src/main/java/frc/robot(master)$ ls
    Main.java  OI.java  Robot.java  RobotMap.java  commands  lib  subsystems  util
+   ```
+2. Setup your contact info which is used in your Git commits
+
+   ```
+   $ cd $DEEPSPACE
+   $ git config user.name "pvu-github"          # This should be your GitHub username
+   $ git config user.email "ptvu92@gmail.com"   # This should match your email associated to your GitHub account
    ```
