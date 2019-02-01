@@ -12,10 +12,11 @@ Listed below will include all of the resources to help every coder on contributi
    * [[Java Coding-style Guidelines|Java Coding-style Guidelines]]
 3. Subsystem Design Details
    * [[DriveTrain Subsystem|DriveTrain Subsystem]]
-   * [[Elevator Subsystem|Elevator Subsystem]]
    * [[Hatch Subsystem|Hatch Subsystem]]
    * [[CargoIntake Subsystem|CargoIntake Subsystem]]
-   * [[CargoLauncher Subsystem|CargoLauncher Subsystem]] (NOTE: Name TBD since this isn't accurate)
+   * [[Arm Subsystem|Arm Subsystem]] (NOTE: Currently this is combined with CargoIntake)
+   * [[Camera Subsystem|Camera Subsystem]]
+   * [[Elevator Subsystem|Elevator Subsystem]]
 3. FRC Robot-Coding Resources
    * [Building and deploying code to a RoboRio](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/1027063-building-and-deploying-to-a-roborio)
    * [Viewing console output](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/599746-viewing-console-output)
