@@ -3,28 +3,33 @@ Listed below are all of the tasks we will have planned this season. Every task w
 
 ## Programming Priorities
 1. Core functions
-   * Drive robot - DONE (Tank drive and arcade drive)
-   * Control functions of robot (actuators) - TODO
-   * Stream a camera feed to the Dashboard (overhead/hopefully also able to see intake a bit) - IN PROGRESS - demoed but not merged to master
+   * Drive robot - DONE - Yunchao and Dane (Tank drive and arcade drive)
+      * DriveTrain Subsystem - DONE - Yunchao
+   * Control functions of robot (actuators) - IN PROGRESS
+      * Hatch Subsystem - MERGED BUT UNTESTED - Yunchao
+      * CargoIntake Subsystem - MERGED BUT UNTESTED - Rahul
+      * Arm Subsystem - TODO - Rahul
+      * Elevator Subsystem - TODO
+   * Stream a camera feed to the Dashboard (overhead/hopefully also able to see intake a bit) - DONE - Dane
+      * Camera Subsystem - TODO - Dane (code currently exists directly in Robot.java)
 2. Improve driving/operating ability (30%-effectiveness)
    * Stream a 2nd camera feed to the Dashboard (overhead/hopefully also able to see intake a bit)
-      * Switching
-      * Simultaneous - IN PROGRESS - demoed but not merged to master
-   * Use sensors for detecting system state
+      * Switching - IN PROGRESS - Dane
+      * Simultaneous - DONE - Dane
+   * Use sensors for detecting system state - IN PROGRESS - Peter (to verify sensors)
       * encoders on drive train
       * limit switches/IR sensors for game object possession
       * hall-effect sensor for lift
       * something to know whether things are extended or not (hatch beak, cargo intake)
-   * Display simple, periodic diagnostic/state information to Dashboard
-   * Allow driver/operator to control things as low, medium, high speeds?
-   * Handle driver/operator OI jitters
-     * Deadband around joystick-axis
-     * Simple ramping around joystick-axis
-     * Consider button release instead of button press for triggering
-   * Increase reliability of functions on OI button choices (e.g., sometimes require both L&R triggers, placement of buttons on stronger/more comfortable fingers)
+   * Display simple, periodic diagnostic/state information to Dashboard - TODO
+   * Allow driver/operator to control things as low, medium, high speeds - 
+   * Handle driver/operator OI jitters - DONE - Rahul and Yunchao
+     * Deadzone around joystick-axis - DONE - Rahul and Yunchao
+     * Simple ramping around joystick-axis - DONE - Rahul and Yunchao
+   * Increase reliability of functions on OI button choices (e.g., sometimes require both L&R triggers, placement of buttons on stronger/more comfortable fingers) - TODO
 3. Improve driving/operating ability (60%-effectiveness)
-   * Allow driver/operator to control things as fine as practically possible
-     * Ramping (Bezier curve?)
+   * Allow driver/operator to control things as fine as practically possible - DONE - Rahul
+     * Advanced ramping
    * Automate! (when practical)
       * Automate using sensors for detecting system state
       * Automate a series (also maybe some in parallel) of commands
