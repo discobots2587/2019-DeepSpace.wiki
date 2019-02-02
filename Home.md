@@ -4,6 +4,7 @@ Listed below will include all of the resources to help every coder on contributi
    * [VSCode Installation](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/1027503-installing-c-and-java-development-tools-for-frc)
    * [Git (source control management)](https://git-scm.com/book/en/v2/Getting-Started-Installing-Git)
    * [[Getting the code|Getting the code]]
+   * [FRC Driver Station (Windows only)](https://wpilib.screenstepslive.com/s/currentCS/m/java/l/1027504-installing-the-frc-update-suite-all-languages)
 2. **REQUIRED MUST-READ** Resources
    * [[Priority Task List|Priority Task List]]
    * [[Command-based Programming 101|Command-based Programming 101]]
