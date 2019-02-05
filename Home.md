@@ -15,7 +15,7 @@ Listed below will include all of the resources to help every coder on contributi
    * [[DriveTrain Subsystem|DriveTrain Subsystem]]
    * [[Hatch Subsystem|Hatch Subsystem]]
    * [[CargoIntake Subsystem|CargoIntake Subsystem]]
-   * [[CargoArm Subsystem|CargoArm Subsystem]] (NOTE: Currently this is combined with CargoIntake)
+   * [[Wrist Subsystem|Wrist Subsystem]]
    * [[Camera Subsystem|Camera Subsystem]]
    * [[Elevator Subsystem|Elevator Subsystem]]
 3. FRC Robot-Coding Resources
