@@ -18,8 +18,8 @@ CAD images (must have access to Discobots Slack channel):
    * We will eventually optimize the manual control with appropriate ramping function(s).
    * NOTE: sensors need to considered during manual control for slowing down towards the end positions and for stopping movement at the end positions
 2. Motor Burnout Mitigation - Expect a limit switch to be attached to each physical backstop, which will turn off the motors (if they are running). NOTE: We may be able to also use an magnetic encoder to also turn off the motors and use limit switches as 2nd failsafe?
-3. SW Presets/Maintaining Wrist position - via PID control/motion profiling
-   * The wrist will likely "droop" due to gravity. If so, we need use PID control to maintain the wrist position despite gravity.
-   * We will need to use PID to accurately and quickly move between "Down", "Upright", and likely other presets for scoring at the Cargo Ship or Rocket Ship.
+3. SW Presets/Maintaining Wrist position - via motion profiling/PID(F) control
+   * The wrist will likely "droop" due to gravity. If so, we need use PID(F) control to maintain the wrist position despite gravity.
+   * We will need to use Motion Magic or PID(F) to accurately and quickly move between "Down", "Upright", and likely other presets for scoring at the Cargo Ship or Rocket Ship.
 
 Expect all "Wrist" functionality to be controlled by the operator's OI. Eventually, we will need to consider the optimal button placement relative to the other functions of the robot. 
