@@ -1,6 +1,10 @@
 # Wrist Subsystem
 The "Wrist" subsystem will contain all components and functionality for controlling the joint that the "CargoIntake" subsystem (and possibly the secondary Hatch Intake subsystem) is connected to. This is placed on the "front" of the robot.
 
+Example command-based Y-axis and Dpad presets with Limit Switch and Quadrature Encoder:
+* https://github.com/TripleHelixProgramming/PowerUp/blob/master/src/org/usfirst/frc/team2363/robot/subsystems/Elevator.java
+* https://github.com/TripleHelixProgramming/PowerUp/tree/master/src/org/usfirst/frc/team2363/robot/commands/elevator
+
 CAD images (must have access to Discobots Slack channel):
 * [Wrist Down CAD (overview - down)](https://files.slack.com/files-pri/T2QQQEVJ8-FFSNAM0F9/image.png)
 * [Wrist Upright CAD (closeup)](https://files.slack.com/files-pri/T2QQQEVJ8-FFWAPLZHS/image.png)
