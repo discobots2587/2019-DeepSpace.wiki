@@ -1,6 +1,11 @@
 # Elevator Subsystem
 The Elevator subsystem will contain all components and functionality for lifting and lowering Cargo. It will be on the back of the robot.
 
+Example command-based, motion magic subsystem control using Y-axis (manual) and Dpad (presets) OI with Limit Switch and Quadrature Encoder:
+* https://github.com/TripleHelixProgramming/PowerUp/blob/master/src/org/usfirst/frc/team2363/robot/subsystems/Elevator.java
+* https://github.com/TripleHelixProgramming/PowerUp/tree/master/src/org/usfirst/frc/team2363/robot/commands/elevator
+
+
 CAD Images:
 
 
