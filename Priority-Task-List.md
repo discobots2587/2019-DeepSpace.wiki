@@ -51,4 +51,5 @@ Listed below are all of the tasks we will have planned this season. Every task w
    2. CargoIntake
    3. Wrist
    4. Elevator (Lift)
-4. Camera vision code to detect reflective tape
+4. Setup Dashboard with info and variables
+5. Camera vision code to detect reflective tape
