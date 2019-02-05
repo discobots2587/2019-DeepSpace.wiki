@@ -8,13 +8,13 @@ Listed below are all of the tasks we will have planned this season. Every task w
    * Control functions of robot (actuators) - IN PROGRESS
       * Hatch Subsystem - MERGED BUT UNTESTED - Yunchao
       * CargoIntake Subsystem - MERGED BUT UNTESTED - Rahul
-      * Arm Subsystem - TODO - Rahul
-      * Elevator Subsystem - TODO
-   * Stream a camera feed to the Dashboard (overhead/hopefully also able to see intake a bit) - DONE - Dane
-      * Camera Subsystem - TODO - Dane (code currently exists directly in Robot.java)
+      * Wrist Subsystem - TODO - Rahul
+      * Elevator Subsystem - TODO - Alaric?
+   * Stream a camera feed to the Dashboard (overhead/hopefully also able to see intake a bit) - DONE - Case and Yunchao
+      * Camera Subsystem - Done - Case and Yunchao
 2. Improve driving/operating ability (30%-effectiveness)
    * Stream a 2nd camera feed to the Dashboard (overhead/hopefully also able to see intake a bit)
-      * Switching - IN PROGRESS - Dane
+      * Switching - DONE - Case and Yunchao
       * Simultaneous - DONE - Dane
    * Use sensors for detecting system state - IN PROGRESS - Peter (to verify sensors)
       * encoders on drive train
@@ -43,14 +43,12 @@ Listed below are all of the tasks we will have planned this season. Every task w
    * Use complex vision-processing (e.g., distance, angles, blob-detection)
    * Stream a 3rd camera feed
 
-## Task List
-* deadband - yunchao - DONE
-* basic-square function for adjusting speed - yunchao - DONE
-* test-making subsystems/commands - operating functions- IN PROGRESS on "Flipside" branch
-  * intake subsystem - yunchao
-  * arm subsystem - alaric & Ryker
-  * catapult subsystem - dane
-  * test logic using sensors
-* driver station-processed video stream
-* advanced ramped - rahul - IN PROGRESS
-* 
+## Task List (2 weeks and 2 weekends left!)
+1. Setup OI controls for driver and operator
+2. Setup Arcade Drive + Driving Straight in Teleop using TalonSRX
+3. Setup and Test each Subsystem
+   1. Hatch
+   2. CargoIntake
+   3. Wrist
+   4. Elevator (Lift)
+4. Camera vision code to detect reflective tape
