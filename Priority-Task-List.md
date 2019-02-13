@@ -6,22 +6,24 @@ Listed below are all of the tasks we will have planned this season. Every task w
    * Drive robot - DONE - Yunchao and Dane (Tank drive and arcade drive)
       * DriveTrain Subsystem - DONE - Yunchao
    * Control functions of robot (actuators) - IN PROGRESS
-      * Hatch Subsystem - MERGED BUT UNTESTED - Yunchao
-      * CargoIntake Subsystem - MERGED BUT UNTESTED - Rahul
-      * Wrist Subsystem - TODO - Rahul
-      * Elevator Subsystem - TODO - Alaric?
+      * Hatch Subsystem - MERGED BUT FAILED TESTING; FIXES IN PROGRESS - Yunchao
+      * CargoIntake Subsystem - MERGED BUT UNTESTED; UPDATES IN PROGRESS - Rahul
+      * Wrist Subsystem - MERGED BUT FAILED TESTING; DEBUGGING IN PROGRESS - Rahul
+      * Elevator Subsystem - TODO - Alaric?/Rahul?
    * Stream a camera feed to the Dashboard (overhead/hopefully also able to see intake a bit) - DONE - Case and Yunchao
       * Camera Subsystem - Done - Case and Yunchao
 2. Improve driving/operating ability (30%-effectiveness)
    * Stream a 2nd camera feed to the Dashboard (overhead/hopefully also able to see intake a bit)
       * Switching - DONE - Case and Yunchao
       * Simultaneous - DONE - Dane
-   * Use sensors for detecting system state - IN PROGRESS - Peter (to verify sensors)
-      * encoders on drive train
-      * limit switches/IR sensors for game object possession
-      * hall-effect sensor for lift
-      * something to know whether things are extended or not (hatch beak, cargo intake)
-   * Display simple, periodic diagnostic/state information to Dashboard - TODO
+   * Use sensors for detecting system state
+      * encoders on drive train - TBD
+      * encoder on wrist - DONE - Rahul/Peter
+      * pigeon on drive train - IN PROGRESS - Case
+      * limit switches/IR sensors for game object possession - DONE - Rahul
+      * hall-effect sensor for lift - TBD
+      * something to know whether things are extended or not (hatch beak, cargo intake) - NOT NEEDED
+   * Display simple, periodic diagnostic/state information to Dashboard - DONE BUT NOT MERGED - Case
    * Allow driver/operator to control things as low, medium, high speeds - 
    * Handle driver/operator OI jitters - DONE - Rahul and Yunchao
      * Deadzone around joystick-axis - DONE - Rahul and Yunchao
@@ -36,6 +38,8 @@ Listed below are all of the tasks we will have planned this season. Every task w
    * Use PI closed-loop control to anything that requires any error-adjustment
    * Use simple vision-processing (e.g., whether target is in front or not)
    * Enable driver to never take eyes off robot (okay for operator)
+   * Add shifting
+   * Add quick-turns
 4. Prevent brownouts/HW failures
 5. Improve driving/operating ability (90%-effectiveness)
    * Display complex, periodic diagnostic/state information to Dashboard
@@ -43,13 +47,11 @@ Listed below are all of the tasks we will have planned this season. Every task w
    * Use complex vision-processing (e.g., distance, angles, blob-detection)
    * Stream a 3rd camera feed
 
-## Task List (2 weeks and 2 weekends left!)
+## Task List (1 week and 1 weekend1 left!)
 1. Setup OI controls for driver and operator
-2. Setup Arcade Drive + Driving Straight in Teleop using TalonSRX
+2. Setup Arcade Drive + Drive/Camera Toggle using TalonSRX
 3. Setup and Test each Subsystem
-   1. Hatch
-   2. CargoIntake
-   3. Wrist
-   4. Elevator (Lift)
-4. Setup Dashboard with info and variables
-5. Camera vision code to detect reflective tape
+   1. Hatch (Auto-disable launcher)
+   2. CargoIntake (IR sensor)
+   3. Wrist (Motion Magic and PIDF, limit switches)
+4. Setup Dashboard with debug info, variables, and camera stream
