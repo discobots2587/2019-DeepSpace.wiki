@@ -30,7 +30,7 @@ The driver will the control the DriveTrain and USBCamera subsystems. Either the 
   * BtnRB - quick turn right (90 degrees)
 
 ## OperatorOI
-The operator will control the Hatch, CargoIntake, Wrist (simple or smart), and Elevator (simple or smart) subsystems. The FightStick controller will be used.
+The operator will control the Hatch, CargoIntake, Wrist (simple or smart), and Elevator (simple or smart) subsystems. The FightStick controller will be used [(MoPei Arcade FightStick)](https://www.amazon.com/MoPei-Arcade-Fighting-Joystick-Controller/dp/B077VPCDKV).
 
 ### Key Ideas
 * Down and Up are intuitive from 2 button-vertical pairs
@@ -51,7 +51,7 @@ The operator will control the Hatch, CargoIntake, Wrist (simple or smart), and E
   * AxisLT (left thumb) - Wrist: go to down position (0 degrees)
     * May want to auto-feed roller if SmartIntake feature reliable (CargoIntake)
   * BtnL1 (left pointer) - Wrist: go to up position (90 degrees)
-  * BtnShare - Wrist: angled position (60? degrees - for scoring into cargo ship)
+  * BtnShare (left middle) - Wrist: angled position (60? degrees - for scoring into cargo ship)
   * BtnA (left thumb) - CargoIntake: roller eject (LIGHT GRAY)
   * BtnX (left pointer) - CargoIntake: roller feed (YELLOW)
   * BtnB (right thumb) - Hatch: launch (RED)
