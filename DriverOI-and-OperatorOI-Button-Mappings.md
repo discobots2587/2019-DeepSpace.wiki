@@ -21,6 +21,7 @@ The driver will the control the DriveTrain and USBCamera subsystems. Either the 
   * BtnA (bottom) - set to low gear (no-op if already in low gear)
     * Consider combining shifting into a single toggle button
     * However, I think separating shifting into separate buttons intuitive and driver doesn't have to 2nd guess
+    * Also toggle between ramped and nonramped only reason to go to high gear is to push through robots since field isn't large enough to drive across the field)
   * BtnX (left) - toggle front-switching (camera, joysticks, Hatch control)
     * Consider moving this to DPAD or the remaining Bumpers/Triggers
   * BtnB (right) - toggle brake/coast
@@ -52,6 +53,7 @@ The operator will control the Hatch, CargoIntake, Wrist (simple or smart), and E
     * May want to auto-feed roller if SmartIntake feature reliable (CargoIntake)
   * BtnL1 (left pointer) - Wrist: go to up position (90 degrees)
   * BtnShare (left middle) - Wrist: angled position (60? degrees - for scoring into cargo ship)
+  * BtnOptions (left middle) - Wrist: toggle smart intake (expected to be rarely used)
   * BtnA (left thumb) - CargoIntake: roller eject (LIGHT GRAY)
   * BtnX (left pointer) - CargoIntake: roller feed (YELLOW)
   * BtnB (right thumb) - Hatch: launch (RED)
