@@ -1,5 +1,5 @@
 # 10 Commandments of Coding
-Shamelessly inspired by the [internet](https://www.quora.com/What-would-be-the-ten-commandments-for-programmers), listed below are the 10 principles we should keep in mind when coding (6 and 8 don't apply to us as much)
+Shamelessly inspired by the [internet](https://www.quora.com/What-would-be-the-ten-commandments-for-programmers), listed below are the 10 principles we should keep in mind when coding (6-9 don't apply to us as much)
 1. Comment your code. It will help you and your teammates in the future. Particularly what the code is trying to do and what's the reason/history behind it.
    * NOTE: It's better to have self-documenting code first though! Only comment when things are unclear from reading the code itself!
 2. Update your comment when you change your code.
