@@ -45,23 +45,21 @@ These files are the foundation of how the code runs.
 
 ### Summary of top-level folders
 1. `subsystem/` - Each subsystem maps to a major physical subsystem on the robot
-   * component(s) initialization with proper `RobotMap.java` port numbering - should be "Private" in scope
+   * component(s) initialization with proper `RobotMap.java` port numbering - should be "private" in scope
    * initialDefaultCommand() setup (if necessary - typically only `DriveTrain.java` is expected to use this)
-   * low-level function(s) which operate on component(s) and exposes functionality to higher-level `commands/` - should be "Public" in scope
+   * low-level function(s) which operate on component(s) and exposes functionality to higher-level `commands/` - should be "public" in scope
 2. `commands/` - Each command is a single function which operates on a subsystem (typically named <SubSystem><Action> like `IntakeSet.java` - as long as each command is easily identifiable to a subsystem)
    * `initialize()` - Called only once per command object instantiation (for setup)
    * `execute()` - Called on every command call (typically on OI-mapped button `.pressed()` or `.released()`)
-   * `isFinished()` - Called after every `execute()` and a return of `False` will return the command back into the scheduler's queue
+   * `isFinished()` - Called after every `execute()` and a return of `False` will return the command back into the scheduler's command queue
    * `end()` - Called after an `isFinished()` call returns True (for cleanup)
-   * `interrupted()` - Called when another command which requires 1+ of the same subsystem is scheduled to run (if any)
+   * `interrupted()` - Called when another command which requires the same subsystem is scheduled to run (if any)
 3. `util/` - Utilities used by any other code are located here
    * Constants.java - All "magic numbers" will be stored here (to minimize hardcoded values directly in code for better readability)
-   * TODO: Add logging utilities here
-4. `lib/` - Libraries used by certain related pieces of code are located here (e.g., all our OI port-mapping to buttons for different controllers - which are used only by the DriveTrain subsystem)
-   * TODO: Add Dashboard library here
+4. `lib/` - Libraries used by certain related pieces of code are located here (e.g., all our OI port-mapping to buttons for different controllers like `Logitech`, `FightStick`, or `Xbox` - which are used only by the DriveTrain subsystem)
 
 ## How are things run? (Scheduling Commands)
-To put simplistically, most of the code is run as a First-In-First-Out (FIFO) queue where `commands` are added to the queue. When the robot starts (via `Main.java`), it runs various initialization and periodic functions (via `Robot.java`) based on the "phase" given by FMS. Periodic functions are called every ~20ms and typically, the scheduler is called within these periodic functions via `Scheduler.getInstance().run();`. When buttons (mapped to commands in `OI.java`) are triggered, it'll add those commands to the scheduler's command queue for future execution.
+Most of the code is run as a First-In-First-Out (FIFO) queue where `commands` are added to the Scheduler's command queue. When the robot starts (via `Main.java`), it runs various initialization and periodic functions (via `Robot.java`) based on the "phase" given by FMS. Periodic functions are called every ~20ms and typically, the scheduler is called within these periodic functions via `Scheduler.getInstance().run();`. When buttons (mapped to commands in `OI.java`) are triggered, it will add those commands to the scheduler's command queue for future execution.
 
 The first commands that are scheduled are any commands specified in the `initializeDefaultCommand()` for each subsystem. Typically, we expect only the `DriveTrain` subsystem to specify this since we want to immediately start driving. We also specifically set the `DriveTrain`'s default command to always return `False` in its `isFinished()` function so that we can continue to drive, especially when no other commands are queued.
 
