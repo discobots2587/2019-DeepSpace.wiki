@@ -9,6 +9,7 @@ The output is calculated as the sum of each of the terms:
 `output = error * kP + integral * kI + derivative * kD + setpoint * kF`
   
 More info about PID loops can be found at these links:  
+* https://docs.google.com/document/d/1D61dinGqP__CHzRfc9yNugnS9K-JTa395_r0qP7L5W8/edit?usp=sharing
 * https://www.csimn.com/CSI_pages/PIDforDummies.html
 * https://www.youtube.com/watch?v=UR0hOmjaHp0  
   
