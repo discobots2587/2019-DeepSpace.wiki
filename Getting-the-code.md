@@ -74,7 +74,7 @@ The code is hosted on GitHub at this link: https://github.com/discobots2587/2019
       export DEEPSPACE_CODE=$DEEPSPACE/src/main/java/frc/robot
 
       # Always start in your current project
-      export CURR_PROJECT=DEEPSPACE_CODE
+      export CURR_PROJECT=$DEEPSPACE_CODE
       cd $CURR_PROJECT
    fi
    ```
@@ -91,6 +91,6 @@ The code is hosted on GitHub at this link: https://github.com/discobots2587/2019
 
    ```
    $ cd $DEEPSPACE
-   $ git config user.name "pvu-github"          # This should be your GitHub username
-   $ git config user.email "ptvu92@gmail.com"   # This should match your email associated to your GitHub account
+   $ git config user.name "YOUR_GITHUB_USERNAME" # This should be your GitHub username
+   $ git config user.email "YOUR_GITHUB_EMAIL"   # This should be your email associated to your GitHub account
    ```
