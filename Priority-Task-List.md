@@ -5,25 +5,25 @@ Listed below are all of the tasks we will have planned this season. Every task w
 1. Core functions
    * Drive robot - DONE - Yunchao and Dane (Tank drive and arcade drive)
       * DriveTrain Subsystem - DONE - Yunchao
-   * Control functions of robot (actuators) - IN PROGRESS
+   * Control functions of robot (actuators) - DONE
       * Hatch Subsystem - DONE - Yunchao
       * CargoIntake Subsystem - DONE - Rahul
       * Wrist Subsystem - SimpleWrist DONE; SmartWrist needs testing - Rahul & Alaric
-      * Lift Subsystem - SimpleLift DONE; SmartLift needs implementation - TBD
+      * Lift Subsystem - SimpleLift DONE; SmartLift needs testing - Rahul
    * Stream a camera feed to the Dashboard (overhead/hopefully also able to see intake a bit) - DONE - Case and Yunchao
       * Camera Subsystem - Done - Case and Yunchao
-2. Improve driving/operating ability (30%-effectiveness)
+2. Improve driving/operating ability (30%-effectiveness) - DONE
    * Stream a 2nd camera feed to the Dashboard (overhead/hopefully also able to see intake a bit)
       * Switching - DONE - Case and Yunchao
       * Simultaneous - DONE - Dane
    * Use sensors for detecting system state
-      * encoders on drive train - TBD
+      * encoders on drive train - WON'T USE
       * encoder on wrist - DONE - Rahul/Peter
       * pigeon on drive train - IN PROGRESS - Case
       * limit switches/IR sensors for game object possession - DONE - Rahul
       * hall-effect sensor for lift - WON'T USE
       * something to know whether things are extended or not (hatch beak, cargo intake) - NOT NEEDED
-   * Display simple, periodic diagnostic/state information to Dashboard - DONE BUT NOT MERGED - Case
+   * Display simple, periodic diagnostic/state information to Dashboard - DONE - Case
    * Allow driver/operator to control things as low, medium, high speeds - NOT NEEDED
    * Handle driver/operator OI jitters - DONE - Rahul and Yunchao
      * Deadzone around joystick-axis - DONE - Rahul and Yunchao
@@ -37,9 +37,9 @@ Listed below are all of the tasks we will have planned this season. Every task w
       * Automate a series (also maybe some in parallel) of commands
    * Use PI closed-loop control to anything that requires any error-adjustment - TBD
    * Use simple vision-processing (e.g., whether target is in front or not) - TBD
-   * Enable driver to never take eyes off robot (okay for operator) - TBD
+   * Enable driver to never take eyes off robot (okay for operator) - NOT NEEDED
    * Add shifting - DONE - Case
-   * Add quick-turns - IN PROGRESS (Yunchao)
+   * Add quick-turns - NOT NEEDED
 4. Prevent brownouts/HW failures - TBD
 5. Improve driving/operating ability (90%-effectiveness)
    * Display complex, periodic diagnostic/state information to Dashboard - TBD
